@@ -58,3 +58,6 @@ footer.bottom p{margin:0 0 8px}
   .cover{width:80px} .cover.small{width:88px}
   .wrap{padding:0 16px}
 }
+
+.rtl{direction:rtl;text-align:right}
+.book .meta h3 span[dir=rtl]{unicode-bidi:isolate}
